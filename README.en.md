@@ -31,7 +31,7 @@ dsh plugin --profile web add dsh-event-fix@0.3.2
 
 Restart DSH web. When the log contains `[event-fix] active`, open **Settings → Invalid action analytics**. A composer pill such as `无效 2/9 · 12.3k tok` will appear after the next turn.
 
-See [QUICKSTART.md](docs/QUICKSTART.md) for a five-minute walkthrough and troubleshooting.
+See [QUICKSTART.md](docs/QUICKSTART.md) (Chinese) or [QUICKSTART.en.md](docs/QUICKSTART.en.md) (English) for a five-minute walkthrough and troubleshooting.
 
 ## CLI
 

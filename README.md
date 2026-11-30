@@ -1,7 +1,7 @@
 # dsh-event-fix
 
 <p>
-  <a href="README.en.md">English</a> | 中文
+  <a href="README.en.md">English</a> | <a href="docs/QUICKSTART.en.md">English quick start</a> | 中文
 </p>
 
 [![CI](https://github.com/SSHOOTING/dsh-event-fix/actions/workflows/ci.yml/badge.svg)](https://github.com/SSHOOTING/dsh-event-fix/actions/workflows/ci.yml)
